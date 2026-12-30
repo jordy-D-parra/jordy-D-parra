@@ -2,9 +2,9 @@
 
 # Jordy Parra
 
-**Backend Developer · Linux, PHP, Laravel & Bases de Datos**
+**Backend Developer · PHP/Laravel · PostgreSQL · Linux**
 
-Construyendo sistemas web pragmáticos, automatización de reportes y APIs con enfoque en mantenibilidad y rendimiento.
+Construyo sistemas web en producción, automatización de reportes y APIs con enfoque en mantenibilidad y rendimiento.
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-GitHub_Pages-111827?style=for-the-badge)](https://jordy-d-parra.github.io/mi-portafolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jordanys--parra--tigrera-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jordanys-parra-tigrera/)
@@ -35,15 +35,15 @@ Construyendo sistemas web pragmáticos, automatización de reportes y APIs con e
   <ul>
     <li><strong>Qué resolvió:</strong> control de asistencia de personal y gestión de horarios institucionales para la extensión San Felipe de la UPEL, con roles diferenciados.</li>
     <li><strong>Qué aprendí:</strong> llevar un sistema desde cero hasta uso real, manejar sesiones, formularios complejos y reportes básicos, y entender por qué la estructura importa tanto como que "funcione".</li>
-    <li><strong>Qué cambiaría hoy:</strong> consolidar una sola conexión a la base de datos, evitar bifurcar controladores (corregir sobre la misma base usando ramas de Git), sacar scripts de diagnóstico del árbol público y hashear contraseñas desde el día uno.</li>
+    <li><strong>Qué cambiaría hoy:</strong> consolidar una sola conexión a la base de datos, evitar duplicar controladores por miedo a romper el código (corregir sobre la misma base usando ramas de Git), sacar scripts de diagnóstico del árbol público y hashear contraseñas desde el día uno.</li>
   </ul>
 </details>
 
 <details>
-  <summary><strong>Dic. 2026 · SIGIET</strong> — Gestión de inventario y soporte técnico (Laravel, MySQL/PostgreSQL, IMAP)</summary>
+  <summary><strong>2026 · SIGIET</strong> — Gestión de inventario y soporte técnico (Laravel, PostgreSQL, IMAP)</summary>
   <br>
   <ul>
-    <li><strong>Qué resolvió:</strong> sistema integral desplegado para la Gobernación del Estado Yaracuy con 34 migraciones, gestión de correo por IMAP, permisos dinámicos por rol y generación de 13 reportes distintos en PDF/Excel (más 3 exclusivos por correo).</li>
+    <li><strong>Qué resolvió:</strong> sistema integral desplegado para la Gobernación del Estado Yaracuy con 34 migraciones, gestión de correo por IMAP, permisos dinámicos por rol y generación de 13 reportes distintos en PDF/Excel (más 3 actas transaccionales enviadas por correo).</li>
     <li><strong>Qué aprendí:</strong> arquitectura escalable en Laravel, diseño de esquemas relacionales robustos, automatización de flujos y pruebas de carga/concurrencia con PHPUnit y k6.</li>
     <li><strong>Estado:</strong> desplegado en <a href="https://sigiet.alwaysdata.net" target="_blank">sigiet.alwaysdata.net</a>.</li>
   </ul>
@@ -66,10 +66,10 @@ Construyendo sistemas web pragmáticos, automatización de reportes y APIs con e
 > [!NOTE]
 > Un registro breve y honesto de errores que cometí al principio y cómo cambié mi forma de trabajar para no repetirlos.
 
-* **No bifurcar controladores por miedo a romper:** En mis primeros sistemas, cuando una función fallaba, creaba una copia con otro nombre (`Controller` vs `Controler`). Hoy trabajo con ramas en Git y corrijo sobre una única fuente de verdad.
-* **Higiene del repositorio desde el día uno:** Los scripts de prueba, archivos de diagnóstico y volcados de base de datos con datos sensibles nunca deben convivir con el código público.
+* **No duplicar código por miedo a romperlo:** Al principio, cuando algo fallaba, creaba archivos nuevos con nombres parecidos en lugar de corregir el original. Hoy uso ramas de Git y mantengo una única fuente de verdad.
+* **Higiene del repositorio desde el día uno:** Los scripts de prueba, archivos de diagnóstico y volcados de base de datos con datos sensibles nunca deben vivir en un repositorio público.
 * **Seguridad básica no negociable:** Credenciales fuera del código (`.env`) y contraseñas siempre con `password_hash()` / bcrypt, sin excepciones.
-* **Delegar en APIs y caché:** Si una tarea es repetitiva (como actualizar el catálogo de proyectos), conviene automatizarla con una API y una capa de caché antes que mantenerla a mano.
+* **Delegar en APIs y caché:** Si una tarea es repetitiva (como actualizar el catálogo de proyectos), vale la pena automatizarla con una API y una capa de caché antes que mantenerla a mano.
 
 ---
 
