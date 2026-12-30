@@ -7,7 +7,7 @@
 Construyendo sistemas web pragmáticos, automatización de reportes y APIs con enfoque en mantenibilidad y rendimiento.
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-GitHub_Pages-111827?style=for-the-badge)](https://jordy-d-parra.github.io/mi-portafolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-alejandro--parra--tigrera-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/alejandro-parra-tigrera/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-alejandro--parra--tigrera-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jordanys-parra-tigrera/)
 
 </div>
 
@@ -78,6 +78,6 @@ Construyendo sistemas web pragmáticos, automatización de reportes y APIs con e
 **¿Hablamos de backend, bases de datos o Linux?**
 
 [![Portafolio](https://img.shields.io/badge/Ver_Portafolio-111827?style=flat-square)](https://jordy-d-parra.github.io/mi-portafolio/)
-[![LinkedIn](https://img.shields.io/badge/Conectar_en_LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/alejandro-parra-tigrera/)
+[![LinkedIn](https://img.shields.io/badge/Conectar_en_LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/jordanys-parra-tigrera/)
 
 </div>
