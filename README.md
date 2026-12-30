@@ -7,7 +7,7 @@
 Construyendo sistemas web pragmáticos, automatización de reportes y APIs con enfoque en mantenibilidad y rendimiento.
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-GitHub_Pages-111827?style=for-the-badge)](https://jordy-d-parra.github.io/mi-portafolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-alejandro--parra--tigrera-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jordanys-parra-tigrera/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jordanys--parra--tigrera-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jordanys-parra-tigrera/)
 
 </div>
 
