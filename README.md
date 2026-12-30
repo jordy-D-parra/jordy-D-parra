@@ -58,3 +58,26 @@ Construyendo sistemas web pragmáticos, automatización de reportes y APIs con e
     <li><strong>Qué mejoraría:</strong> invalidación de caché más fina (TTL por repositorio o webhooks) y manejo explícito de fallos cuando la API externa tarda en responder.</li>
   </ul>
 </details>
+
+---
+
+## Notas de campo · Lecciones que me dejó el camino
+
+> [!NOTE]
+> Un registro breve y honesto de errores que cometí al principio y cómo cambié mi forma de trabajar para no repetirlos.
+
+* **No bifurcar controladores por miedo a romper:** En mis primeros sistemas, cuando una función fallaba, creaba una copia con otro nombre (`Controller` vs `Controler`). Hoy trabajo con ramas en Git y corrijo sobre una única fuente de verdad.
+* **Higiene del repositorio desde el día uno:** Los scripts de prueba, archivos de diagnóstico y volcados de base de datos con datos sensibles nunca deben convivir con el código público.
+* **Seguridad básica no negociable:** Credenciales fuera del código (`.env`) y contraseñas siempre con `password_hash()` / bcrypt, sin excepciones.
+* **Delegar en APIs y caché:** Si una tarea es repetitiva (como actualizar el catálogo de proyectos), conviene automatizarla con una API y una capa de caché antes que mantenerla a mano.
+
+---
+
+<div align="center">
+
+**¿Hablamos de backend, bases de datos o Linux?**
+
+[![Portafolio](https://img.shields.io/badge/Ver_Portafolio-111827?style=flat-square)](https://jordy-d-parra.github.io/mi-portafolio/)
+[![LinkedIn](https://img.shields.io/badge/Conectar_en_LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/alejandro-parra-tigrera/)
+
+</div>
