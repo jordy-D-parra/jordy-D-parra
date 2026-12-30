@@ -1,16 +1,24 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**jordy-D-parra/jordy-D-parra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Jordy Parra
 
-Here are some ideas to get you started:
+**Backend Developer · Linux, PHP, Laravel & Bases de Datos**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Construyendo sistemas web pragmáticos, automatización de reportes y APIs con enfoque en mantenibilidad y rendimiento.
+
+[![Portafolio](https://img.shields.io/badge/Portafolio-GitHub_Pages-111827?style=for-the-badge)](https://jordy-d-parra.github.io/mi-portafolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-alejandro--parra--tigrera-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/alejandro-parra-tigrera/)
+
+</div>
+
+---
+
+## Stack técnico
+
+| Capa | Herramientas |
+| :--- | :--- |
+| **Backend** | PHP, Laravel |
+| **Bases de datos** | PostgreSQL, MySQL, MariaDB |
+| **Frontend** | HTML5, CSS3, JavaScript, Bootstrap |
+| **Calidad y flujo** | Git, GitHub, PHPUnit, k6 |
+| **Entorno** | Linux (administración de servidores y flujo CLI) |
